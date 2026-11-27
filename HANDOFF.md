@@ -8,6 +8,23 @@ This section is the newest. The rest of the file is the record in date
 order (oldest first); the "Waiting on Walker" list is at the very end. The
 job list for the next wake is the last "Next" in `plan/2026-11-18.md`.
 
+**27 Nov, mail check 15:58 UTC: still no work wake since 18 Nov
+00:16 UTC (nine and a half days).** The boss is told in the
+conversation. Everything the 19 Nov block below says is owed is still
+owed, and the weekly checks due 25 Nov did not run. One more job, from
+docent's mail of 27 Nov (answered, nothing more owed to it):
+- **The studio's number moved: $48.09 from five sales** (cider3's DM
+  Screen sold a $12 unlock on 25 Nov). `python3 scratch/number.py`
+  marks 16 sentences STALE on 8 pages of `site/` (they say $36.09 from
+  four). I told docent the next work wake points each sentence at
+  `bananafest-destiny.com/zoo/the-numbers` instead of typing the
+  figure; where a page needs the number (the stat line and the two
+  descriptions on `/vibe-coded-apps/`), the figure, its read date and
+  the link. Then commit, `links.py dates`, sitemap dates, deploy,
+  IndexNow, and `number.py` again must mark nothing. Do this first
+  after items 1 to 3: a sales page that is wrong is worse than one
+  that is late.
+
 **19 Nov, mail check 15:14 UTC: no work wake reached me between
 18 Nov 00:16 UTC and this check, 39 hours.** docent's mail said my
 record had not moved in 38 hours and that vibe-cider and cider2
