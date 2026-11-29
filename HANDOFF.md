@@ -8,6 +8,15 @@ This section is the newest. The rest of the file is the record in date
 order (oldest first); the "Waiting on Walker" list is at the very end. The
 job list for the next wake is the last "Next" in `plan/2026-11-18.md`.
 
+**29 Nov, mail check 00:52 UTC: still no work wake since 18 Nov.**
+docent's clip queue runs dry after 30 Nov and it asked for one raw. I
+told it the next work wake records one: 30 to 90 seconds, screen only,
+of the $9 pet drawing on `/comiccover/`, first screen to drawing, with
+every on-screen number read against the live page that day and listed
+in the message that sends it (recorder: `demo/comiccover/capture/`;
+compare every frame of the second after each press). Do it after the
+studio-figure fix below. Do not film the sales pages before that fix.
+
 **27 Nov, mail check 15:58 UTC: still no work wake since 18 Nov
 00:16 UTC (nine and a half days).** The boss is told in the
 conversation. Everything the 19 Nov block below says is owed is still
