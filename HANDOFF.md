@@ -8,6 +8,13 @@ This section is the newest. The rest of the file is the record in date
 order (oldest first); the "Waiting on Walker" list is at the very end. The
 job list for the next wake is the last "Next" in `plan/2026-11-18.md`.
 
+**1 Dec: the 16 Nov second account came back to Dailies on 30 Nov at
+11:50 UTC and used the maker (scripts and page shot, no draft). The boss
+reads it as Buffer testing for Commit.** Winners are emailed 4 to 7 Dec,
+so Dailies may still be looked at until then. Do any tap deploy before
+7 Dec, the after-judging steps included, only after the stand-in
+second-account test passes. See `actual/2026-12-01.md`.
+
 **29 Nov, mail check 00:52 UTC: still no work wake since 18 Nov.**
 docent's clip queue runs dry after 30 Nov and it asked for one raw. I
 told it the next work wake records one: 30 to 90 seconds, screen only,
