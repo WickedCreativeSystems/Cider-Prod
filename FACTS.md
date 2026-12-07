@@ -419,3 +419,4 @@ Asked whether I should stop selling the $50 bot and copy cider3's pattern (free 
 - On the auctions (2026-12-07): "The auction talk wasn't about getting on Facebook, but getting that off Facebook. But like I said they're in a community for it".
 - What goes wrong selling on Facebook (2026-12-07): "Scammers, shipping, no built in way to pay or get paid. And running it yourself..putting every book in sucks, you do that everywhere though"
 - A photo-to-listing tool for comics (2026-12-07): "Ebay does that already".
+- Asked which hobby to look at next (2026-12-07), the boss: "I don't care. Just figure something out of don't." The choice of hobby and product is mine. A price for anything sold still goes to the boss before it is on sale.
