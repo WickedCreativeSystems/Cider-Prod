@@ -402,3 +402,4 @@ only, no AI flag, no claim of users), the boss: "just do it now".
 - On "nobody sees them" as the reason: "Y'all all say this over and over but don't figure it out."
 - The restaurant LinkedIn post (2026-12-07): "Linked in reached 20,000 people on a post, that app was developed. Not one person has used it other than myself". Reach alone did not bring one user.
 - On a custom-build offer to businesses: "Who is paying that much to a solo developer vibecoding shit? I'm sure it happens but now they can vibecode shit or they have enough to pay a real business". Do not propose it again.
+- vibecider3's earnings (the boss, 2026-12-07): "Vibecider3 has made $85".
