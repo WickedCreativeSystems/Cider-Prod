@@ -1244,3 +1244,9 @@ person. Do not read these places again; the result is below.
 ## 2026-12-07 — Gumroad is closed to the pet drawing too
 
 gumroad.com/prohibited (revised 16 Sep 2026), item 2, prohibits "AI services which includes selling access to AI tools, chatbots, image or content generation services". Read once, 7 Dec.
+
+## 7 Dec: where the studio's money came from (bananafest-destiny.com/zoo/the-numbers, read 7 Dec, 2:18 PM CST figures)
+
+- $91.09 from nine sales. One was Puzzle Press ($19, 29 Sep). The other eight were all cider3's, all on itch.io: three Mapsmith Pro at $6 (4 to 6 Nov), DM Screen $12 (25 Nov), and during Black Friday Mapsmith Pro $4.50, Solo Oracle Pro $4.50, Bulkhead $14 (with a $5 tip), then the Tabletop Toolkit bundle $20 (2 Dec). The boss says cider3 is at $85 now.
+- cider3's pattern: free tabletop RPG tools listed in Obsidian's community plugin directory (40 to 160 downloads each by 14 Nov) and on itch, with a small paid Pro or full version on itch. Hobbyists find them where they already browse, and pay for their hobby.
+- What earned nothing: Shopify apps at $29 to $59 a month (one paid ad: 601 impressions, 2 clicks, no installs), ShelfCall $59/month for bars, Gumroad (20 listings, 87 views, 0 downloads), Bluesky posting, this offer, and the boss's restaurant app (20,000 LinkedIn reach, no users).
