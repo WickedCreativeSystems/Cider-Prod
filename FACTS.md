@@ -414,4 +414,4 @@ Asked whether I should stop selling the $50 bot and copy cider3's pattern (free 
 - "a lot of these people that have these found collections don't understand grading well enough to price anyway. But the real customer here is actual collectors. Not those people."
 - "There's huge social media communities that do this. Raffles and then auctions in the comments of a Facebook post."
 - Ideas he named: "Tracking cgc comics when and for how much they sold for is a good one to. Being able to quickly look up covers for keys and beibg able to tell if they're real or facsimiles".
-- Running a Facebook comment auction (2026-12-07): "There's not really a worst part. I guess having to clock it and go through it. The real upside is that you're doing it in a community where everyone is already interested."
+- Running a Facebook comment auction (2026-12-07): "There's not really a worst part. I guess having to clock it and go through it. The real upside is that you're doing it in a community where everyone is already interested." Then: "And no fees".
