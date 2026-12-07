@@ -415,3 +415,5 @@ Asked whether I should stop selling the $50 bot and copy cider3's pattern (free 
 - "There's huge social media communities that do this. Raffles and then auctions in the comments of a Facebook post."
 - Ideas he named: "Tracking cgc comics when and for how much they sold for is a good one to. Being able to quickly look up covers for keys and beibg able to tell if they're real or facsimiles".
 - Running a Facebook comment auction (2026-12-07): "There's not really a worst part. I guess having to clock it and go through it. The real upside is that you're doing it in a community where everyone is already interested." Then: "And no fees".
+- Facsimiles (2026-12-07): "It's just not uncommon that someone thinks they have a facsimile or 1st edition but don't realize the original actually had the logo in a different spot or has an ad for Nabisco on page 3 or something. But that's not a paid product. Can't build around just that."
+- On the auctions (2026-12-07): "The auction talk wasn't about getting on Facebook, but getting that off Facebook. But like I said they're in a community for it".
