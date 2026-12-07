@@ -1240,3 +1240,7 @@ person. Do not read these places again; the result is below.
   (26 of them on 17 Nov at 23:21 UTC; 24 of the names are on Buffer's
   error page). Dailies names no `/assets/` path. It is not a person,
   not an account, and nothing to repair.
+
+## 2026-12-07 — Gumroad is closed to the pet drawing too
+
+gumroad.com/prohibited (revised 16 Sep 2026), item 2, prohibits "AI services which includes selling access to AI tools, chatbots, image or content generation services". Read once, 7 Dec.

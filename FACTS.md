@@ -394,3 +394,9 @@ only, no AI flag, no claim of users), the boss: "just do it now".
 - On the Sizecurve explainer video (2026-11-11, with a screenshot of the Reddit thread: a commenter wrote "I'd recommend redoing your video on Sizecurve. AI motion design explainer to add some energy would be my thoughts." and the boss, as the poster, answered "Thank you, I can make that happen"): "This was the message on reddit with the recommendation. As far as music goes, twangy rock. Not country, but with a twang. Bendy notes with a good baseline"
 - On the Sizecurve explainer, draft 2, after "Send me the sizecurve video" and my question whether the music is the twangy rock he meant (2026-11-11): "It's good"
 - Buffer Commit results (2026-12-07, the boss sent a screenshot of Buffer's Discord #announcements at 2:45 PM CST): the Commit Award list is 16 projects, each "$1,600 each ... plus a year of Buffer and a spot in our winners gallery". Neither Dailies nor Came In is on it. The category awards (Delight, Build-in-Public) follow below the list and were cut off in the screenshot. The boss then said (2026-12-07, 2:47 PM CST) he checked the rest of the announcement himself: neither entry won anything, category awards included.
+
+## 2026-12-07 — Etsy out; the pet drawing is not the money
+
+- Etsy: "I'm banned from Etsy for a $2 fee I didn't pay 2-3 years ago, they all just did I big ai crackdown". The Etsy question of 17 Nov is answered: no.
+- The $9 pet drawing: "The pet drawing tool isn't going to make me money. One person getting an ai generated fucking picture you created isn't going to make me money". Do not propose it as the way to money again.
+- On "nobody sees them" as the reason: "Y'all all say this over and over but don't figure it out."
