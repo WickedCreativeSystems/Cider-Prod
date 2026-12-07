@@ -1257,3 +1257,13 @@ gumroad.com/prohibited (revised 16 Sep 2026), item 2, prohibits "AI services whi
 - **Cataloging without typing every issue.** "Almost 20 long boxes ... don't have to type every comic name" (68 comments), "take a pic of the comic cover and log it" (26), "scan a barcode or a picture of the cover ... export to CSV" (20), "free or very cheap ... and their worth" (45), "Comic Geeks ... don't have values on some variant covers". Existing answers named: CLZ, League of Comic Geeks. Crowded.
 - **A box someone found or inherited: what is worth pulling before selling.** Dad's basement, 502 books, CLZ says $3,800, "what would you pull before selling as a lot?" (37); inherited antique-store stock (14); 125+ 80s/90s from a coworker, "what do I do?" (11); "best value estimation app?" (16). These people are not collectors, have money at stake and want an answer once.
 - Not found yet: comics' equivalent of Obsidian's plugin list, a directory where these people already browse.
+
+## 7 Dec: which hobbies use Obsidian (`scratch/obsidian_hobbies.py`, Obsidian's public plugin list and download counts, read 7 Dec)
+
+11,381 plugins, 170.8 million downloads in all. Matched by words in name and description, so rough. Hobbies by total downloads:
+- Tabletop RPG (cider3's): 127 plugins, 1.49M; Fantasy Statblocks 377k, Dice Roller 292k, Initiative Tracker 168k.
+- Fiction writing: 90 plugins, 608k; Novel word count 210k, Longform 201k.
+- Books and reading: 61 plugins, 698k, but mostly note tools (Book Search 243k, Kindle Highlights 175k).
+- Language learning: 237 plugins, 1.37M, mostly study tools (Spaced Repetition 647k).
+- Smaller: cooking 137k (Recipe view 66k), music 103k (Chord Sheets 27k), genealogy 86k (one plugin, Charted Roots, 81k), chess 52k, collecting under 10k once false matches are removed. Comics: none of note.
+- Downloads are not sales: the list says nothing about who pays.
