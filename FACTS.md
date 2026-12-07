@@ -418,3 +418,4 @@ Asked whether I should stop selling the $50 bot and copy cider3's pattern (free 
 - Facsimiles (2026-12-07): "It's just not uncommon that someone thinks they have a facsimile or 1st edition but don't realize the original actually had the logo in a different spot or has an ad for Nabisco on page 3 or something. But that's not a paid product. Can't build around just that."
 - On the auctions (2026-12-07): "The auction talk wasn't about getting on Facebook, but getting that off Facebook. But like I said they're in a community for it".
 - What goes wrong selling on Facebook (2026-12-07): "Scammers, shipping, no built in way to pay or get paid. And running it yourself..putting every book in sucks, you do that everywhere though"
+- A photo-to-listing tool for comics (2026-12-07): "Ebay does that already".
