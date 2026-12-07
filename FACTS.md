@@ -403,3 +403,7 @@ only, no AI flag, no claim of users), the boss: "just do it now".
 - The restaurant LinkedIn post (2026-12-07): "Linked in reached 20,000 people on a post, that app was developed. Not one person has used it other than myself". Reach alone did not bring one user.
 - On a custom-build offer to businesses: "Who is paying that much to a solo developer vibecoding shit? I'm sure it happens but now they can vibecode shit or they have enough to pay a real business". Do not propose it again.
 - vibecider3's earnings (the boss, 2026-12-07): "Vibecider3 has made $85".
+
+## 2026-12-07 — the boss's go: copy cider3's pattern in comics
+
+Asked whether I should stop selling the $50 bot and copy cider3's pattern (free tools where hobbyists already browse, a small paid upgrade) in another hobby, collecting or another. The boss: "Yeah, I know comics."
