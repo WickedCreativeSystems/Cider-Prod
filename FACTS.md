@@ -407,3 +407,10 @@ only, no AI flag, no claim of users), the boss: "just do it now".
 ## 2026-12-07 — the boss's go: copy cider3's pattern in comics
 
 Asked whether I should stop selling the $50 bot and copy cider3's pattern (free tools where hobbyists already browse, a small paid upgrade) in another hobby, collecting or another. The boss: "Yeah, I know comics."
+
+## 2026-12-07 — comics: the boss's knowledge
+
+- "if you ask any real collector those prices are bunk. Looking up eBay sales is the best way to find current pricing. It's the most up to date usually. And you see what someone actually paid for it not 'what it's worth'" (about CLZ / CovrPrice values).
+- "a lot of these people that have these found collections don't understand grading well enough to price anyway. But the real customer here is actual collectors. Not those people."
+- "There's huge social media communities that do this. Raffles and then auctions in the comments of a Facebook post."
+- Ideas he named: "Tracking cgc comics when and for how much they sold for is a good one to. Being able to quickly look up covers for keys and beibg able to tell if they're real or facsimiles".
