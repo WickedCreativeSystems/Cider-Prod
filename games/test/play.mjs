@@ -1,4 +1,4 @@
-// Plays Moonpeep in headless Chrome: screenshots, then a simple bot that leaps only
+// Plays Moonpeep in headless Chrome (a file path or an https URL): screenshots, then a simple bot that leaps only
 // when the aim ray hits the next planet clear of spikes. Usage:
 //   CHROME=<chrome-headless-shell> OUT=<dir> node play.mjs <path to index.html> [seconds]
 import { chromium } from "playwright-core";
@@ -12,7 +12,7 @@ for (const [name, vp, touch] of [["phone", { width: 390, height: 844 }, true], [
   const page = await ctx.newPage();
   page.on("pageerror", e => errors.push(`${name}: ${e.message}`));
   page.on("console", m => { if (m.type() === "error") errors.push(`${name} console: ${m.text()}`); });
-  await page.goto("file://" + file);
+  await page.goto(/^https?:/.test(file) ? file : "file://" + file);
   await page.waitForTimeout(800);
   await page.screenshot({ path: `${OUT}/${name}-title.png` });
   await page.mouse.click(vp.width / 2, vp.height / 2);

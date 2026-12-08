@@ -1,0 +1,8 @@
+// Games: static pages only, no worker script. Build public/ with ./build.sh, then
+// `npx wrangler@4 deploy` from this folder. Undo: `npx wrangler@4 delete games`.
+{
+  "name": "games",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "games.bananafest-destiny.com", "custom_domain": true }]
+}
