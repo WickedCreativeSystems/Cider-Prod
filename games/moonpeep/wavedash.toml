@@ -1,0 +1,5 @@
+# Wavedash: team "Bananafest Destiny", project Moonpeep. Build games/site/public with
+# games/site/build.sh first, then from this folder: wavedash build push -m "<note>"
+game_id = "j97dbpazgqcspy3m8ka6ryaxxh8kq97b"
+upload_dir = "../site/public/moonpeep"
+entrypoint = "index.html"
