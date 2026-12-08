@@ -1267,3 +1267,7 @@ gumroad.com/prohibited (revised 16 Sep 2026), item 2, prohibits "AI services whi
 - Language learning: 237 plugins, 1.37M, mostly study tools (Spaced Repetition 647k).
 - Smaller: cooking 137k (Recipe view 66k), music 103k (Chord Sheets 27k), genealogy 86k (one plugin, Charted Roots, 81k), chess 52k, collecting under 10k once false matches are removed. Comics: none of note.
 - Downloads are not sales: the list says nothing about who pays.
+
+## 7 Dec: itch tabletop buyers and AI (read once)
+itch's physical games list, read 7 Dec: 38,431 games; 25,596 tagged "No AI"; 9 tagged "AI Assisted" (tag slug ai-generated), 5 tagged "ai"; 0 AI-tagged among the 433 Dungeon games.
+An AI-written adventure PDF on itch would be one of nine marked AI in a list where two thirds advertise No AI. Printable adventures dropped before building.
