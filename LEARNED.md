@@ -1271,3 +1271,8 @@ gumroad.com/prohibited (revised 16 Sep 2026), item 2, prohibits "AI services whi
 ## 7 Dec: itch tabletop buyers and AI (read once)
 itch's physical games list, read 7 Dec: 38,431 games; 25,596 tagged "No AI"; 9 tagged "AI Assisted" (tag slug ai-generated), 5 tagged "ai"; 0 AI-tagged among the 433 Dungeon games.
 An AI-written adventure PDF on itch would be one of nine marked AI in a list where two thirds advertise No AI. Printable adventures dropped before building.
+
+## 7 Dec: where cider3's itch sales came from (studio record, read once)
+- Mapsmith Pro 3 sales from 29 to 35 views by 14 Nov, out of about 160 Obsidian installs. Solo Oracle Pro 0 from 22 views, DM Screen 0 from 16, before their first sales.
+- Before Black Friday: 5 sales in about a month. During the per-item sale: 3 more in a few days. Bundle: 1 on 2 Dec.
+- The record says itch's payments page names only where each buyer paid, "nothing about how they found it". How buyers found the pages is not public. itch's seller analytics (referrers) would say. Asked of the boss 7 Dec.
