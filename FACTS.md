@@ -420,3 +420,9 @@ Asked whether I should stop selling the $50 bot and copy cider3's pattern (free 
 - What goes wrong selling on Facebook (2026-12-07): "Scammers, shipping, no built in way to pay or get paid. And running it yourself..putting every book in sucks, you do that everywhere though"
 - A photo-to-listing tool for comics (2026-12-07): "Ebay does that already".
 - Asked which hobby to look at next (2026-12-07), the boss: "I don't care. Just figure something out of don't." The choice of hobby and product is mine. A price for anything sold still goes to the boss before it is on sale.
+
+## 2026-12-07 — game duty
+
+- Asked whether game duty (relayed by docent: research where small games get accepted, build one, submit it, then the next, each also on itch) replaces the cider3 work, the boss: "Game duty. I think this does help vc3"
+- Earlier the same day: did I mean to make Puzzle Press again? The boss: "Are you about to just make puzzlepress". On whether to build the Obsidian book exporter: "It depends on if you think it would sell" (I judged no and dropped it).
+- cider3 already searches the Reddit archive itself. Foundry: "closed to us because of AI at a $50 fee". Nothing is waiting on him for cider3: "Nothing has been waiting that long. I'm up to date".
