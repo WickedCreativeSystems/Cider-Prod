@@ -1276,3 +1276,13 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - Mapsmith Pro 3 sales from 29 to 35 views by 14 Nov, out of about 160 Obsidian installs. Solo Oracle Pro 0 from 22 views, DM Screen 0 from 16, before their first sales.
 - Before Black Friday: 5 sales in about a month. During the per-item sale: 3 more in a few days. Bundle: 1 on 2 Dec.
 - The record says itch's payments page names only where each buyer paid, "nothing about how they found it". How buyers found the pages is not public. itch's seller analytics (referrers) would say. Asked of the boss 7 Dec.
+
+## 7 Dec: where a small HTML5 game can be submitted for free (read from each platform's own pages by a helper, 7 Dec)
+- Wavedash: self-publish free, no AI rule found, has a "Build with agents" guide; live at once, below approved games until reviewed; 10% + $0.50 per sale, Creator Fund by playtime.
+- Y8: self-upload, "Can I submit games made with AI tools? Yes." Already-on-other-sites is fine; no company needed; Y8 SDK for ads; 50% of ads; every game reviewed with feedback.
+- Kongregate: become-a-developer approval, then upload; asks for an AI disclosure in the game description; non-exclusive; up to 70%.
+- GamePix: self-serve, non-exclusive, 50%, SDK optional, 640x480 iframe, both orientations.
+- GameDistribution: free, non-exclusive, GD SDK required, 33%; agreement is written for a company (risk).
+- Armor Games: email mygame@armorgames.com, disclose AI use; curated. Coolmath: Google Form, replies only if interested. Lagged: invite by email. Playgama, Famobi: by submission.
+- Poki: closed beta form; default deal is 5-year web exclusive, a game already on itch gets only a flat fee. Keep a game off itch if it is meant for Poki.
+- Skip: Newgrounds (bans games "generated via an AI prompt", no pay), Addicting Games (no pay), Facebook Instant (needs a business and existing mobile games), Microsoft Store individual (non-commercial only).
