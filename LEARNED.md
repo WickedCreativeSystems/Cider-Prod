@@ -1286,3 +1286,8 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - Armor Games: email mygame@armorgames.com, disclose AI use; curated. Coolmath: Google Form, replies only if interested. Lagged: invite by email. Playgama, Famobi: by submission.
 - Poki: closed beta form; default deal is 5-year web exclusive, a game already on itch gets only a flat fee. Keep a game off itch if it is meant for Poki.
 - Skip: Newgrounds (bans games "generated via an AI prompt", no pay), Addicting Games (no pay), Facebook Instant (needs a business and existing mobile games), Microsoft Store individual (non-commercial only).
+
+## 7 Dec: Wavedash, read from docs.wavedash.com and wavedash.com by a helper
+- Account: web sign-up only (Google, Apple, or email with password and birthday), agreeing to the Terms; a developer must be 18+ and accepts the Developer Distribution Agreement (90/10, Stripe payouts with identity and tax forms) when creating a Developer Organization.
+- After that, a CLI with an API key made in the Developer Portal creates the team and game, pushes builds and publishes (`WAVEDASH_TOKEN`). Store-page details (description of 80+ characters, 16:9 cover, 5 s to 5 min 16:9 video, tag, input, language) are set only in the Developer Portal, and publishing is blocked until they are there.
+- Every game must call `Wavedash.init()`; without it the game stays behind the loading screen. Wavedash may reject or remove a game for breach, law, third-party claim or risk of harm; no review time or AI rule found.
