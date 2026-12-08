@@ -29,11 +29,13 @@ function resize() {
 addEventListener("resize", resize); resize();
 
 // ---------- sound (Web Audio, created on first tap) ----------
-let ac = null, muted = localStorage.getItem("mp_muted") === "1";
+// Saved settings. Inside a store's iframe storage can be blocked; then the game plays on without saving.
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+let ac = null, muted = store.get("mp_muted") === "1";
 const muteBtn = document.getElementById("mute");
 function drawMute() { muteBtn.textContent = muted ? "×" : "♪"; muteBtn.style.opacity = muted ? 0.5 : 1; }
 drawMute();
-muteBtn.addEventListener("pointerdown", e => { e.stopPropagation(); muted = !muted; localStorage.setItem("mp_muted", muted ? "1" : "0"); drawMute(); });
+muteBtn.addEventListener("pointerdown", e => { e.stopPropagation(); muted = !muted; store.set("mp_muted", muted ? "1" : "0"); drawMute(); });
 function tone(freq, dur, type = "sine", vol = 0.15, slide = 0) {
   if (muted) return;
   if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; } }
@@ -54,7 +56,7 @@ function rr(a, b) { return a + (b - a) * rnd(); }
 // ---------- state ----------
 const PALETTE = [["#ffb703", "#fb8500"], ["#8ecae6", "#219ebc"], ["#b5e48c", "#52b69a"], ["#f4acb7", "#e5989b"], ["#cdb4db", "#9d4edd"], ["#ffd6a5", "#f08080"]];
 let state = "title"; // title | play | dead
-let planets, stars, parts, player, camY, tide, score, best = +localStorage.getItem("mp_best") || 0, streak, shake, deadT, lastLand, newBest, nextIndex;
+let planets, stars, parts, player, camY, tide, score, best = +store.get("mp_best") || 0, streak, shake, deadT, lastLand, newBest, nextIndex;
 const bg = []; for (let i = 0; i < 140; i++) bg.push({ x: Math.random(), y: Math.random(), z: Math.random() * 0.8 + 0.2 });
 
 function makePlanet(i, prev) {
@@ -113,7 +115,7 @@ function die(why) {
   state = "dead"; deadT = 0; shake = 14; deathWhy = why;
   burst(player.x, player.y, "#ffffff", 30, 260);
   tone(200, 0.5, "sawtooth", 0.12, 0.25);
-  if (score > best) { best = score; newBest = true; localStorage.setItem("mp_best", best); }
+  if (score > best) { best = score; newBest = true; store.set("mp_best", best); }
 }
 
 // ---------- update ----------
@@ -281,6 +283,8 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+// Wavedash puts window.Wavedash on the page only when the game runs there; anywhere else this does nothing.
+if (window.Wavedash) window.Wavedash.init();
 // test hook: lets an automated check read the state without changing play
 window.__mp = () => ({ deathWhy, state, score, best, onPlanet: player.on ? player.on.i : null, camY, tide, planets: planets.length });
 </script>
