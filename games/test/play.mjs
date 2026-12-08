@@ -19,28 +19,7 @@ for (const [name, vp, touch] of [["phone", { width: 390, height: 844 }, true], [
   await page.waitForTimeout(300);
   await page.screenshot({ path: `${OUT}/${name}-start.png` });
   // the bot: decide inside the page every frame
-  await page.evaluate(() => {
-    window.__bot = { presses: 0, lands: [] };
-    function tick() {
-      if (state === "play" && player.on) {
-        const p = player.on, a = p.rot + player.ang, dx = Math.cos(a), dy = Math.sin(a);
-        const t = planets.find(q => q.i === p.i + 1);
-        if (t) {
-          // ray from player against target circle, using its position a little ahead for drifting planets
-          const fx = player.x - t.x, fy = player.y - t.y, b = fx * dx + fy * dy, c = fx * fx + fy * fy - (t.R + 9) ** 2, disc = b * b - c;
-          if (disc > 0 && -b - Math.sqrt(disc) > 0) {
-            const s = -b - Math.sqrt(disc), time = s / 520, hx = player.x + dx * s, hy = player.y + dy * s;
-            const local = Math.atan2(hy - t.y, hx - t.x) - (t.rot + t.spin * time);
-            const safe = t.spikes.every(sp => Math.abs(Math.atan2(Math.sin(local - sp.a), Math.cos(local - sp.a))) > sp.w / 2 + 0.35);
-            if (safe && !t.drift) { press(); window.__bot.presses++; }
-            else if (safe && t.drift && Math.abs(Math.cos(time * t.drift.sp)) > 0) { press(); window.__bot.presses++; }
-          }
-        }
-      }
-      requestAnimationFrame(tick);
-    }
-    tick();
-  });
+  await page.addScriptTag({ path: new URL("./bot.js", import.meta.url).pathname });
   const t0 = Date.now(); let shot = 0, deaths = 0, maxScore = 0, prevState = "play";
   while (Date.now() - t0 < +secs * 1000) {
     await page.waitForTimeout(250);
