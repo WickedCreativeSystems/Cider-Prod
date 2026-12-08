@@ -27,3 +27,4 @@ forboss/
 
 # drafts shown to docent, not for posting
 site/media/drafts/
+games/test/node_modules
