@@ -1304,3 +1304,4 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - 8 Dec 11:55 PM CST: Moonpeep submitted for Y8 review by the boss (Build 001, version 1.0, "Adapts to any size"). Y8's words: "Review request submitted. It can take up to 10 days for our team to review the game". Docent mail waits for Y8's review answer (same as Wavedash). Look for it by 19 Dec.
 - 8 Dec 11:58 PM CST: Wavedash: new Moonpeep build (pause and mute on window blur) pushed and published, build mn777p9zkje81eymeq4qxjmhd98ksmrc; the store page answers 200.
 - 9 Dec 12:01 AM CST, docent: Moonpeep is the first card on bananafest-destiny.com/arcade (links to games.bananafest-destiny.com/moonpeep/). Mail docent each new game's URL when it is live.
+- 9 Dec: Moonpeep live on itch at https://bananafestdestiny.itch.io/moonpeep (boss published, free, HTML, plays in browser; served file is ours plus itch's own bytes at the end; bot playtest passes on it). Mailed docent.
