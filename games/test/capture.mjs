@@ -1,7 +1,7 @@
 // Records Moonpeep for store pages on a fixed clock, so no frame is dropped: the page's
 // requestAnimationFrame and performance.now are replaced, and each frame is stepped by hand
 // and screenshotted. Writes cover.png (title screen) and frames/0000.png... for ffmpeg.
-// Usage: CHROME=<chrome-headless-shell> OUT=<dir> node capture.mjs <path or URL> [seconds] [width] [height]
+// Usage: CHROME=<chrome-headless-shell> OUT=<dir> [DPR=3] node capture.mjs <path or URL> [seconds] [width] [height]
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 const [file, secs = "12", w = "1920", h = "1080"] = process.argv.slice(2);
@@ -10,7 +10,7 @@ const OUT = process.env.OUT, FPS = 30;
 fs.mkdirSync(`${OUT}/frames`, { recursive: true });
 const browser = await chromium.launch({ executablePath: process.env.CHROME });
 const vp = { width: +w, height: +h };
-const page = await (await browser.newContext({ viewport: vp, deviceScaleFactor: 1 })).newPage();
+const page = await (await browser.newContext({ viewport: vp, deviceScaleFactor: +(process.env.DPR || 1) })).newPage();
 const errors = []; page.on("pageerror", e => errors.push(e.message));
 await page.addInitScript(fps => {
   let t = 1000, q = [];
