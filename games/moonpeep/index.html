@@ -278,7 +278,11 @@ function drawStar(x, y, r, t) {
 
 // ---------- loop ----------
 let last = performance.now(), paused = false;
-document.addEventListener("visibilitychange", () => { paused = document.hidden; last = performance.now(); });
+// Pause and silence whenever the player leaves: tab hidden or window loses focus (store rule, Y8).
+function setPaused(p) { paused = p; last = performance.now(); if (ac) { if (p) ac.suspend(); else if (!muted) ac.resume(); } }
+document.addEventListener("visibilitychange", () => setPaused(document.hidden));
+addEventListener("blur", () => setPaused(true));
+addEventListener("focus", () => setPaused(document.hidden));
 function frame(now) {
   const dt = Math.min(0.033, (now - last) / 1000); last = now;
   if (!paused) { update(dt); draw(); }
