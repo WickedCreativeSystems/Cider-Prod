@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Moonpeep: everything for Y8</title>
+<style>
+  body { margin: 0; padding: 16px; background: #0b0f24; color: #eef; font: 16px/1.4 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 24px; } h2 { font-size: 18px; margin: 28px 0 6px; }
+  img, video { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+  img.portrait { max-width: 50%; }
+  a.dl, button { display: inline-block; margin: 8px 0; padding: 10px 14px; border-radius: 8px; border: 0;
+    background: #f0507a; color: #fff; font: 600 15px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  pre { white-space: pre-wrap; background: #1b2147; padding: 12px; border-radius: 8px; margin: 6px 0 0; font: 15px/1.4 system-ui, sans-serif; }
+  section { border-top: 1px solid #2a3166; }
+</style>
+</head>
+<body>
+<main>
+<h1>Moonpeep: everything for Y8</h1>
+
+<section><h2>1. Game file</h2>
+<a class="dl" href="moonpeep-y8.zip" download>Download moonpeep-y8.zip</a></section>
+
+<section><h2>2. Screenshot 760x570 (also the thumbnail)</h2>
+<img src="screenshot-760x570.png" alt="">
+<a class="dl" href="screenshot-760x570.png" download>Download</a></section>
+
+<section><h2>3. Widescreen 1280x720</h2>
+<img src="widescreen-1280x720.png" alt="">
+<a class="dl" href="widescreen-1280x720.png" download>Download</a></section>
+
+<section><h2>4. Landscape promo 1920x1080</h2>
+<img src="promo-landscape-1920x1080.png" alt="">
+<a class="dl" href="promo-landscape-1920x1080.png" download>Download</a></section>
+
+<section><h2>5. Portrait promo 1080x1920</h2>
+<img class="portrait" src="promo-portrait-1080x1920.png" alt="">
+<a class="dl" href="promo-portrait-1080x1920.png" download>Download</a></section>
+
+<section><h2>6. Game card promo 760x570</h2>
+<img src="card-760x570.png" alt="">
+<a class="dl" href="card-760x570.png" download>Download</a></section>
+
+<section><h2>7. Gameplay video 1280x720, 17 seconds</h2>
+<video src="gameplay-1280x720-17s.mp4" controls muted playsinline preload="metadata"></video>
+<a class="dl" href="gameplay-1280x720-17s.mp4" download>Download</a></section>
+
+<section><h2>8. Title</h2><pre>Moonpeep</pre><button>Copy</button></section>
+<section><h2>9. Description</h2><pre>Tap to leap from spinning planet to spinning planet. Climb past the rising tide, dodge the spikes, grab the stars.</pre><button>Copy</button></section>
+<section><h2>10. Controls</h2><pre>Tap, click or press Space to leap. Walls bounce you back. Spikes and the tide do not.</pre><button>Copy</button></section>
+<section><h2>11. AI Declaration</h2><pre>The game's code was written by an AI coding agent (Claude). There are no image or sound files: the art and sound are drawn and synthesised by that code.</pre><button>Copy</button></section>
+</main>
+<script>
+document.querySelectorAll("button").forEach(b => b.onclick = () => {
+  const t = b.previousElementSibling.textContent;
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });
+});
+</script>
+</body>
+</html>
