@@ -14,3 +14,7 @@ mkdir -p public/files && cp ../moonpeep/store/cover-1920x1080.png public/files/m
 mkdir -p public/files/y8 && cp ../moonpeep/store/y8/* public/files/y8/ && cp ../moonpeep/y8/moonpeep-y8.zip public/files/y8/ && cp ../moonpeep/y8/out/index.html public/files/y8/moonpeep-y8-index.html
 cp y8.html public/files/y8/index.html
 ls public/files/y8
+# itch upload: the plain game (no SDK) zipped, the cover, and one page with everything, at /files/itch/
+mkdir -p public/files/itch && cp ../moonpeep/store/itch/* public/files/itch/ && cp itch.html public/files/itch/index.html
+(cd ../moonpeep && python3 -c "import zipfile; z=zipfile.ZipFile('../site/public/files/itch/moonpeep-itch.zip','w',zipfile.ZIP_DEFLATED); z.write('index.html'); z.close()")
+ls public/files/itch
