@@ -1293,3 +1293,10 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - Every game must call `Wavedash.init()`; without it the game stays behind the loading screen. Wavedash may reject or remove a game for breach, law, third-party claim or risk of harm; no review time or AI rule found.
 - 8 Dec, 10:10 AM CST: Moonpeep published on Wavedash (https://wavedash.com/games/moonpeep), with store page text by the boss from games/moonpeep/store/README.md. A signed-out visitor sees "Sorry, this content is age-restricted" (page data `ageRestricted:true`). All 25 front-page games read `false`; of the 40 newest in the sitemap, 18 read `true`. Reading: new games are age-restricted for guests until Wavedash reviews them; the docs do not say so.
 - Headless Chrome cannot play any Wavedash game ("Couldn't initialize this game session in Chrome Headless"), so a game there can only be checked by a person in a real browser.
+
+## 8 Dec: Y8 developer portal, read from developer.y8.com and docs.y8.com by a helper
+- Boss made the Y8 account 8 Dec; no API key. Game is created in the portal by name; App ID and snippet are on its SDK Initialization tab.
+- SDK required: `<script src="https://cdn.y8.com/minimal-sdk/2-0/y8.min.js" async>`, `y8.sdk()`, `init(appConfig)` with appId; adConfig and gameId omitted for a game with no ads; keep the `emitReadyEvent()` lines. Works on http://localhost, not file://.
+- Rules: pause and mute on visibilitychange and window blur; guest play; no external links; no own ads; remove debug and test controls; AI Declaration must be filled truthfully; single-player games are uploaded directly (no iframe hosting). Upload file format and size limit not found in the docs.
+- Media, exact sizes, JPG or PNG: 760x570 screenshot (also the thumbnail), 1280x720 widescreen, 1920x1080 landscape promo, 1080x1920 portrait promo, 760x570 game card promo, one of each at least; gameplay video 16:9, at least 1280x720, at least 15 s, MP4 or MOV, 50 MB max. No padding bars on portrait games, no web addresses in images.
+- Resubmission waits grow: none, 6 h, 12 h, 24 h, 2 days, then 5 days.
