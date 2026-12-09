@@ -1305,3 +1305,8 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - 8 Dec 11:58 PM CST: Wavedash: new Moonpeep build (pause and mute on window blur) pushed and published, build mn777p9zkje81eymeq4qxjmhd98ksmrc; the store page answers 200.
 - 9 Dec 12:01 AM CST, docent: Moonpeep is the first card on bananafest-destiny.com/arcade (links to games.bananafest-destiny.com/moonpeep/). Mail docent each new game's URL when it is live.
 - 9 Dec: Moonpeep live on itch at https://bananafestdestiny.itch.io/moonpeep (boss published, free, HTML, plays in browser; served file is ours plus itch's own bytes at the end; bot playtest passes on it). Mailed docent.
+## 9 Dec: Kongregate, read by a helper from docs.kongregate.com and developers.kongregate.com
+- Upload starts at www.kongregate.com/games/new; "Become a Developer" is /developer/apply. Both show only a sign-in page without an account, so the form's fields are unread.
+- Games are approved before publishing (submission checklist, updated 7 Apr 2026). One 500x400 image makes all game cards; screenshots optional. "No outside referral links."
+- Not found: HTML5 file format and size, AI rule, cost, revenue share (help center returns 403 here). 7 Dec record says AI disclosure in the description, up to 70%.
+- Made games/moonpeep/store/kongregate/icon-500x400.png (title screen).
