@@ -10,11 +10,18 @@
   canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; }
   #mute { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 10px; width: 44px; height: 44px; border: 0; border-radius: 22px;
           background: rgba(255,255,255,0.12); color: #fff; font: 20px/44px system-ui, sans-serif; cursor: pointer; z-index: 2; }
+  #board { position: fixed; top: max(10px, env(safe-area-inset-top)); left: 10px; height: 44px; padding: 0 14px; border: 0; border-radius: 22px;
+           background: rgba(255,255,255,0.12); color: #fff; font: 600 16px/44px system-ui, sans-serif; cursor: pointer; z-index: 2; }
+  #board[hidden], #privacy[hidden] { display: none; }
+  #privacy { position: fixed; bottom: max(10px, env(safe-area-inset-bottom)); left: 10px; padding: 8px 10px; border: 0; background: none;
+             color: rgba(255,255,255,0.55); font: 14px system-ui, sans-serif; text-decoration: underline; cursor: pointer; z-index: 2; }
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
 <button id="mute" aria-label="Sound on or off">♪</button>
+<button id="board" hidden>🏆 Leaderboard</button>
+<button id="privacy" hidden>Privacy</button>
 <script>
 "use strict";
 // Moonpeep. One file, no assets: everything is drawn and synthesised here.
@@ -116,6 +123,7 @@ function die(why) {
   burst(player.x, player.y, "#ffffff", 30, 260);
   tone(200, 0.5, "sawtooth", 0.12, 0.25);
   if (score > best) { best = score; newBest = true; store.set("mp_best", best); }
+  if (host) host.submitScore(score);
 }
 
 // ---------- update ----------
@@ -289,6 +297,14 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+// The Android app puts window.MoonpeepHost on the page (Google Play Games leaderboard); anywhere else
+// it is absent, the Leaderboard button stays hidden and no score is sent anywhere.
+var host = window.MoonpeepHost && window.MoonpeepHost.hasLeaderboard() ? window.MoonpeepHost : null;
+const boardBtn = document.getElementById("board");
+boardBtn.addEventListener("pointerdown", e => { e.stopPropagation(); if (host) host.showLeaderboard(); });
+const privacyBtn = document.getElementById("privacy");
+privacyBtn.addEventListener("pointerdown", e => { e.stopPropagation(); if (window.MoonpeepHost) window.MoonpeepHost.openPrivacy(); });
+setInterval(() => { boardBtn.hidden = !host || state === "play"; privacyBtn.hidden = !window.MoonpeepHost || state !== "title"; }, 200);
 // Wavedash puts window.Wavedash on the page only when the game runs there; anywhere else this does nothing.
 if (window.Wavedash) window.Wavedash.init();
 // test hook: lets an automated check read the state without changing play

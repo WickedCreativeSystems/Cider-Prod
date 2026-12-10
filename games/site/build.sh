@@ -6,6 +6,8 @@ rm -rf public && mkdir -p public
 cp home.html public/index.html
 cp 404.html public/404.html
 for g in moonpeep; do mkdir -p "public/$g" && cp "../$g/index.html" "public/$g/index.html"; done
+# Moonpeep's privacy policy (Google Play needs one), at /moonpeep/privacy
+cp moonpeep-privacy.html public/moonpeep/privacy.html
 # store-page cover and video, so they can be downloaded from a phone
 mkdir -p public/files && cp ../moonpeep/store/cover-1920x1080.png public/files/moonpeep-cover.png && cp ../moonpeep/store/preview-12s.mp4 public/files/moonpeep-preview.mp4
 
