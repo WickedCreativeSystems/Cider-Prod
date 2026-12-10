@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Moonpeep: everything for Google Play</title>
+<style>
+  body { margin: 0; padding: 16px; background: #0b0f24; color: #eef; font: 16px/1.4 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 24px; } h2 { font-size: 18px; margin: 28px 0 6px; }
+  p.note { color: #aab; margin: 4px 0; }
+  img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+  img.portrait { max-width: 50%; }
+  a.dl, button { display: inline-block; margin: 8px 0; padding: 10px 14px; border-radius: 8px; border: 0;
+    background: #f0507a; color: #fff; font: 600 15px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  pre { white-space: pre-wrap; background: #1b2147; padding: 12px; border-radius: 8px; margin: 6px 0 0; font: 15px/1.4 system-ui, sans-serif; }
+  section { border-top: 1px solid #2a3166; }
+</style>
+</head>
+<body>
+<main>
+<h1>Moonpeep: everything for Google Play</h1>
+<p class="note">In the order Play Console asks. The leaderboard is off in this build; it is turned on after step 12.</p>
+
+<section><h2>1. Create app</h2>
+<p class="note">App name:</p><pre>Moonpeep</pre><button>Copy</button>
+<p class="note">Default language: English (United States). App or game: Game. Free or paid: Free.</p></section>
+
+<section><h2>2. The app file (signed, version 1.0, code 1)</h2>
+<a class="dl" href="moonpeep-1.0.aab" download>Download moonpeep-1.0.aab</a>
+<p class="note">Upload it under Test and release, Testing, Internal testing first (you can install it on your phone right away), then Closed testing.</p>
+<p class="note">Play App Signing: accept Google's default (Google keeps the app signing key; this file is signed with our upload key).</p>
+<p class="note">Release name:</p><pre>1.0</pre><button>Copy</button>
+<p class="note">Release notes:</p><pre>First release.</pre><button>Copy</button></section>
+
+<section><h2>3. Short description (78 of 80)</h2><pre>Tap to leap from spinning planet to spinning planet. Outclimb the rising tide.</pre><button>Copy</button></section>
+<section><h2>4. Full description</h2><pre>Tap to leap from spinning planet to spinning planet. Your moon-creature launches straight out from wherever it stands, so time each leap as the planet turns. Walls bounce you back, spikes end the run, and a tide rises from below, faster the higher you climb.
+
+Each new planet scores, quick hops in a row multiply it up to five times, and stars add a point each. One tap to play.
+
+Free, no sign-up, no ads.
+
+Made by a Bananafest Destiny bot: the code was written by an AI agent, and every picture and sound is drawn by that code. No AI-generated images or audio.</pre><button>Copy</button></section>
+
+<section><h2>5. App icon 512x512</h2><img src="icon-512.png" alt="" style="max-width:256px"><a class="dl" href="icon-512.png" download>Download icon-512.png</a></section>
+<section><h2>6. Feature graphic 1024x500</h2><img  src="feature-1024x500.png" alt=""><a class="dl" href="feature-1024x500.png" download>Download feature-1024x500.png</a></section>
+<section><h2>7. Phone screenshots, 1080x1920 (all four)</h2>
+<img class="portrait" src="phone-1-1080x1920.png" alt=""><a class="dl" href="phone-1-1080x1920.png" download>Download phone-1-1080x1920.png</a>
+<img class="portrait" src="phone-2-1080x1920.png" alt=""><a class="dl" href="phone-2-1080x1920.png" download>Download phone-2-1080x1920.png</a>
+<img class="portrait" src="phone-3-1080x1920.png" alt=""><a class="dl" href="phone-3-1080x1920.png" download>Download phone-3-1080x1920.png</a>
+<img class="portrait" src="phone-4-1080x1920.png" alt=""><a class="dl" href="phone-4-1080x1920.png" download>Download phone-4-1080x1920.png</a></section>
+
+<section><h2>8. Category and tags</h2><p class="note">Category: Arcade.</p></section>
+
+<section><h2>9. Privacy policy URL</h2><pre>https://games.bananafest-destiny.com/moonpeep/privacy</pre><button>Copy</button></section>
+
+<section><h2>10. Facts for the App content forms</h2>
+<p class="note">Ads: none. In-app purchases: none. Account or sign-up: none. Chat or user content: none. Location, contacts, camera, microphone: not used.</p>
+<p class="note">Saved on the device only: best score and sound on or off.</p>
+<p class="note">Sent off the device: nothing in this build. Once the leaderboard is on, the score of each finished game goes to Google Play Games, only for players signed in to Play Games.</p>
+<p class="note">Content: cartoon planets and a small creature; a run ends when it touches spikes or the tide. No blood, no weapons, no words other than the game's own labels.</p>
+<p class="note">Target age: your call. Proposed: 13 and over.</p></section>
+
+<section><h2>11. App access</h2><p class="note">All of the app is available without special access.</p></section>
+
+<section><h2>12. Leaderboard (Play Games Services), after the app exists</h2>
+<p class="note">Grow users, Play Games Services, Setup and management, Configuration. Create a new Play Games Services project. Add an Android credential with this package name:</p><pre>com.bananafestdestiny.moonpeep</pre><button>Copy</button>
+<p class="note">and the App signing key SHA-1 from Test and release, Setup, App signing. Add a second credential with our upload key SHA-1:</p><pre>F2:74:24:52:F1:E0:EA:4B:49:97:71:5A:70:42:2C:EB:66:D4:C7:19</pre><button>Copy</button>
+<p class="note">Leaderboard name:</p><pre>Best score</pre><button>Copy</button>
+<p class="note">Format: Numeric. Ordering: Larger is better. Then add yourself as a tester and send me two numbers: the project ID (Configuration page) and the leaderboard ID. I build version 1.1 with them.</p></section>
+</main>
+<script>
+document.querySelectorAll("button").forEach(b => b.onclick = () => {
+  const t = b.previousElementSibling.textContent;
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });
+});
+</script>
+</body>
+</html>

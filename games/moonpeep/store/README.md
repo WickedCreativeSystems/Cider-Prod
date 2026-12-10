@@ -26,3 +26,13 @@ Tags: arcade, casual, one-button, space, endless, hyper-casual
 Input: touch, mouse, keyboard (space)
 Language: English
 Price: free
+
+## Google Play (`play/`)
+
+- `icon-512.png` (RGBA), `feature-1024x500.png` (title screen at 1024x500), `phone-1..4-1080x1920.png`
+  (title, two play frames, game over; captured with `HOST=1 DPR=3` at 360x640 so the app-only Leaderboard
+  and Privacy buttons show as in the app).
+- Everything for the upload, with copy buttons: https://games.bananafest-destiny.com/files/play/ (`games/site/play.html`).
+- Upload key: `.tools/keys/moonpeep-upload.jks` (not in git), passwords in `games/moonpeep/android/keystore.properties`
+  (not in git). SHA-1 F2:74:24:52:F1:E0:EA:4B:49:97:71:5A:70:42:2C:EB:66:D4:C7:19. If it is lost, Play App Signing
+  lets the account owner ask Google for an upload key reset.

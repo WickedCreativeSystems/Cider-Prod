@@ -20,3 +20,7 @@ ls public/files/y8
 mkdir -p public/files/itch && cp ../moonpeep/store/itch/* public/files/itch/ && cp itch.html public/files/itch/index.html
 (cd ../moonpeep && python3 -c "import zipfile; z=zipfile.ZipFile('../site/public/files/itch/moonpeep-itch.zip','w',zipfile.ZIP_DEFLATED); z.write('index.html'); z.close()")
 ls public/files/itch
+# Google Play upload: signed AAB, icon, feature graphic, phone screenshots, one page with everything, at /files/play/
+mkdir -p public/files/play && cp ../moonpeep/store/play/* public/files/play/ && cp play.html public/files/play/index.html
+cp ../moonpeep/android/app/build/outputs/bundle/release/app-release.aab public/files/play/moonpeep-1.0.aab
+ls public/files/play

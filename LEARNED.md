@@ -1310,3 +1310,10 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - Games are approved before publishing (submission checklist, updated 7 Apr 2026). One 500x400 image makes all game cards; screenshots optional. "No outside referral links."
 - Not found: HTML5 file format and size, AI rule, cost, revenue share (help center returns 403 here). 7 Dec record says AI disclosure in the description, up to 70%.
 - Made games/moonpeep/store/kongregate/icon-500x400.png (title screen).
+## 10 Dec: Google Play and Play Games Services, read by a helper from Google's own help and developer pages
+- Developer account costs $25 once. Personal accounts made after 13 Nov 2023 must run a closed test with at least 12 testers opted in for 14 days in a row before production access.
+- New apps: target API 36, upload as AAB, Play App Signing. The Play Games credential needs the App signing key SHA-1 (Test and release > Setup > App signing); add the upload key SHA-1 as a second credential for test builds.
+- Required: a privacy policy URL in the listing and reachable inside the app; Data safety form; IARC content rating questionnaire; target audience (a child-like art style brings the under-13 question; 13+ unless the boss says otherwise).
+- Listing media: icon 512x512 32-bit PNG with alpha; feature graphic 1024x500 JPG or 24-bit PNG, no alpha; 2 to 8 phone screenshots; games need at least 3 portrait 1080x1920 screenshots to be shown in recommendations. Name 30 chars, short description 80, full description 4,000.
+- Leaderboard: create the app as a game, then Play Games Services > Configuration: OAuth consent screen (games, games_lite scopes), Android credential, a leaderboard (Larger is better, numeric), testers, then Publish game settings. The app needs the project ID and leaderboard ID in strings.xml (ours stays off while both are empty).
+- 10 Dec: privacy policy live at https://games.bananafest-destiny.com/moonpeep/privacy (200, checked by curl).
