@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Moonpeep</string>
     <!-- From Play Console > Play Games Services > Configuration (the project ID, digits). Empty: no leaderboard. -->
-    <string name="game_services_project_id" translatable="false"></string>
+    <string name="game_services_project_id" translatable="false">997868377132</string>
     <!-- From Play Console > Play Games Services > Leaderboards (starts with Cg). Empty: no leaderboard. -->
-    <string name="leaderboard_id" translatable="false"></string>
+    <string name="leaderboard_id" translatable="false">CgkIrKjcrIUdEAIQAg</string>
 </resources>
