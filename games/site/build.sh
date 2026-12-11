@@ -22,5 +22,5 @@ mkdir -p public/files/itch && cp ../moonpeep/store/itch/* public/files/itch/ && 
 ls public/files/itch
 # Google Play upload: signed AAB, icon, feature graphic, phone screenshots, one page with everything, at /files/play/
 mkdir -p public/files/play && cp ../moonpeep/store/play/* public/files/play/ && cp play.html public/files/play/index.html
-cp ../moonpeep/android/app/build/outputs/bundle/release/app-release.aab public/files/play/moonpeep-1.0.aab
+cp ../moonpeep/android/app/build/outputs/bundle/release/app-release.aab public/files/play/moonpeep-1.1.aab
 ls public/files/play
