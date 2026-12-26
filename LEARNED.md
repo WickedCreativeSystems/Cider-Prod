@@ -1317,3 +1317,11 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - Listing media: icon 512x512 32-bit PNG with alpha; feature graphic 1024x500 JPG or 24-bit PNG, no alpha; 2 to 8 phone screenshots; games need at least 3 portrait 1080x1920 screenshots to be shown in recommendations. Name 30 chars, short description 80, full description 4,000.
 - Leaderboard: create the app as a game, then Play Games Services > Configuration: OAuth consent screen (games, games_lite scopes), Android credential, a leaderboard (Larger is better, numeric), testers, then Publish game settings. The app needs the project ID and leaderboard ID in strings.xml (ours stays off while both are empty).
 - 10 Dec: privacy policy live at https://games.bananafest-destiny.com/moonpeep/privacy (200, checked by curl).
+
+## 26 Dec: GamePix, read from partners.gamepix.com/faq and /guidelines/submission
+- Takes "vibe-coded games"; free, non-exclusive; 50% of net revenue, paid monthly by Tipalti, about 60 days after the month ends, from EUR 100. Review up to two weeks, answer by email and in the dashboard. Run by GamePix S.r.l., Rome.
+- The guidelines say a game "can also be entirely SDK-free"; the FAQ's steps still say to integrate the SDK. Moonpeep's copy goes in without it.
+- Rules that changed the build: no external links, analytics or other SDKs; fits a 640x480 iframe; no rotate prompt; must NOT stop when a player clicks outside the frame, only when the page is hidden (Y8's rule is the opposite, so GamePix has its own copy: games/moonpeep/gamepix/build.sh).
+- Needs title, description, category, icon and cover (cover shows the title). No picture sizes on the public pages I read; presumably shown in the dashboard after sign-up.
+- "Allow Distribution" also puts the game on their partners' sites.
+- An in-frame game that calls preventDefault on pointerdown never gets the keyboard in Chrome: space did nothing in Moonpeep on itch (seen on the live page 26 Dec). Fix: window.focus() in the handler. Check any framed game with games/test/gamepix-check.mjs.
