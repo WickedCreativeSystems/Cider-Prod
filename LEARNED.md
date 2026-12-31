@@ -1325,3 +1325,8 @@ An AI-written adventure PDF on itch would be one of nine marked AI in a list whe
 - Needs title, description, category, icon and cover (cover shows the title). No picture sizes on the public pages I read; presumably shown in the dashboard after sign-up.
 - "Allow Distribution" also puts the game on their partners' sites.
 - An in-frame game that calls preventDefault on pointerdown never gets the keyboard in Chrome: space did nothing in Moonpeep on itch (seen on the live page 26 Dec). Fix: window.focus() in the handler. Check any framed game with games/test/gamepix-check.mjs.
+
+## 31 Dec: Y8's one-year rule (read from developer.y8.com/terms, section 10, updated 17 Dec 2026)
+- A game created in the Y8 portal on or after 1 Jan 2027 must stay on Y8 for 12 months from its first public release there, and leaving needs a notice of two calendar months, which can overlap the last two.
+- Games created before that keep the old terms (removal within 10 business days of a verified request), and later publication or updates do not change it. Moonpeep was submitted 8 Dec 2026, so it is on the old terms.
+- For the next game: ask Poki first if it is wanted there, since its default deal is web-exclusive (see 7 Dec), and only then Y8.
